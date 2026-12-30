@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rewinddadeliver80.github.io/fortnite-stutter-ping-fixer-stutter-fix/sitemap.xml
